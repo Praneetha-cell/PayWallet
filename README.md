@@ -13,6 +13,10 @@ A digital wallet service: user registration, wallet top-up and money transfers, 
 - **Tests** – JUnit integration tests (HTTP layer + DB) and concurrency tests (same-key race, overdraft race, opposing transfers).
 - **Swagger UI** at `/swagger-ui.html`, **Docker** + `docker-compose`.
 
+## Screenshot
+
+![PayWallet Swagger UI](docs/swagger.png)
+
 ## Run with Docker (easiest)
 
 ```bash
@@ -20,6 +24,8 @@ docker compose up --build
 ```
 
 API on http://localhost:8080 · Swagger UI on http://localhost:8080/swagger-ui.html
+
+If port 8080 is already in use, change `"8080:8080"` to `"8081:8080"` in `docker-compose.yml` and use port 8081 instead.
 
 ## Run locally
 
